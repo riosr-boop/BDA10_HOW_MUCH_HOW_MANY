@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How Much & How Many — Complete Grammar Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  :root {
+    --many: #1a56db;
+    --many-light: #dbeafe;
+    --many-mid: #93c5fd;
+    --much: #c2410c;
+    --much-light: #ffedd5;
+    --much-mid: #fdba74;
+    --neutral: #1e293b;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --bg: #ffffff;
+    --bg2: #f8fafc;
+    --green: #15803d;
+    --green-light: #dcfce7;
+    --red: #b91c1c;
+    --red-light: #fee2e2;
+    --gold: #92400e;
+    --gold-light: #fef3c7;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: var(--bg);
+    color: var(--neutral);
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--neutral);
+    padding: 60px 40px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 18px,
+      rgba(255,255,255,0.03) 18px,
+      rgba(255,255,255,0.03) 19px
+    );
+  }
+  .header-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 18px;
+  }
+  header h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.1;
+    position: relative;
+  }
+  header h1 .many { color: #60a5fa; }
+  header h1 .much { color: #fb923c; }
+  header h1 .amp  { color: #94a3b8; }
+  .header-sub {
+    margin-top: 16px;
+    color: #94a3b8;
+    font-size: 1rem;
+    font-style: italic;
+    position: relative;
+  }
+  .header-pills {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+  .pill {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    padding: 5px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.15);
+    color: #cbd5e1;
+  }
+
+  /* ── LAYOUT ── */
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* ── SECTION TITLE ── */
+  .section {
+    padding: 56px 0 0;
+  }
+  .section-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .section h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+  .section p { margin-bottom: 16px; color: #334155; }
+
+  /* ── DIVIDER ── */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--line);
+    margin: 52px 0 0;
+  }
+
+  /* ── CARDS ── */
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 28px;
+  }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+
+  .card {
+    border-radius: 14px;
+    padding: 28px;
+    border: 2px solid transparent;
+  }
+  .card.many {
+    background: var(--many-light);
+    border-color: var(--many-mid);
+  }
+  .card.much {
+    background: var(--much-light);
+    border-color: var(--much-mid);
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .card-icon {
+    width: 38px; height: 38px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .many .card-icon { background: var(--many); }
+  .much .card-icon { background: var(--much); }
+  .card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+  }
+  .many .card h3 { color: var(--many); }
+  .much .card h3 { color: var(--much); }
+
+  /* ── DEFINITION BOX ── */
+  .def-box {
+    background: var(--bg2);
+    border-left: 4px solid var(--neutral);
+    border-radius: 0 10px 10px 0;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+  .def-box.many { border-left-color: var(--many); }
+  .def-box.much { border-left-color: var(--much); }
+  .def-box p { margin: 0; font-size: 1rem; }
+
+  /* ── FORMULA BOX ── */
+  .formula {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.95rem;
+    padding: 18px 24px;
+    border-radius: 10px;
+    margin: 18px 0;
+    line-height: 1.9;
+  }
+  .formula.many { background: var(--many-light); color: #1e3a8a; border: 1px solid var(--many-mid); }
+  .formula.much { background: var(--much-light); color: #7c2d12; border: 1px solid var(--much-mid); }
+  .formula strong { font-weight: 600; }
+
+  /* ── EXAMPLE ROWS ── */
+  .ex-list { list-style: none; margin: 16px 0 24px; }
+  .ex-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.97rem;
+    color: #1e293b;
+  }
+  .ex-list li:last-child { border-bottom: none; }
+  .bullet {
+    flex-shrink: 0;
+    margin-top: 2px;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 700;
+    font-family: 'DM Mono', monospace;
+    color: #fff;
+  }
+  .many .bullet, .bullet.many { background: var(--many); }
+  .much .bullet, .bullet.much { background: var(--much); }
+  .bullet.neutral { background: var(--neutral); }
+
+  .ex-en { font-weight: 600; display: block; }
+  .ex-note { font-size: 0.83rem; color: var(--muted); font-style: italic; display: block; margin-top: 2px; }
+
+  /* ── COMPARISON TABLE ── */
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0;
+    font-size: 0.94rem;
+  }
+  .compare-table th {
+    padding: 13px 16px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: left;
+  }
+  .compare-table th.many { background: var(--many); color: #fff; }
+  .compare-table th.much { background: var(--much); color: #fff; }
+  .compare-table th.neutral { background: var(--neutral); color: #fff; }
+  .compare-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  .compare-table tr:last-child td { border-bottom: none; }
+  .compare-table tr:nth-child(even) td { background: var(--bg2); }
+  .compare-table td.many { color: var(--many); font-weight: 600; }
+  .compare-table td.much { color: var(--much); font-weight: 600; }
+
+  /* ── HIGHLIGHT BOX ── */
+  .hi-box {
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 24px 0;
+    position: relative;
+  }
+  .hi-box.green { background: var(--green-light); border: 1px solid #86efac; }
+  .hi-box.red   { background: var(--red-light);   border: 1px solid #fca5a5; }
+  .hi-box.gold  { background: var(--gold-light);  border: 1px solid #fcd34d; }
+  .hi-box.neutral { background: var(--bg2); border: 1px solid var(--line); }
+  .hi-box-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .hi-box.green .hi-box-label { color: var(--green); }
+  .hi-box.red   .hi-box-label { color: var(--red); }
+  .hi-box.gold  .hi-box-label { color: var(--gold); }
+  .hi-box.neutral .hi-box-label { color: var(--muted); }
+  .hi-box p { margin: 0; font-size: 0.95rem; }
+
+  /* ── TWO-COL EXAMPLES ── */
+  .ex-2col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 20px 0;
+  }
+  @media (max-width: 560px) { .ex-2col { grid-template-columns: 1fr; } }
+  .ex-2col-box {
+    border-radius: 10px;
+    padding: 16px 18px;
+    font-size: 0.93rem;
+  }
+  .ex-2col-box.many { background: var(--many-light); border: 1px solid var(--many-mid); }
+  .ex-2col-box.much { background: var(--much-light); border: 1px solid var(--much-mid); }
+  .ex-2col-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .ex-2col-box.many .ex-2col-label { color: var(--many); }
+  .ex-2col-box.much .ex-2col-label { color: var(--much); }
+  .ex-2col-box p { margin: 0 0 6px; font-weight: 600; }
+  .ex-2col-box p:last-child { margin: 0; }
+
+  /* ── EXERCISES ── */
+  .exercises-section {
+    background: var(--neutral);
+    padding: 60px 0 70px;
+    margin-top: 64px;
+  }
+  .exercises-section .container { }
+  .ex-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .ex-header .section-tag { color: #64748b; }
+  .ex-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 10px;
+  }
+  .ex-header p { color: #94a3b8; font-size: 0.97rem; }
+
+  .ex-grid {
+    display: grid;
+    gap: 14px;
+  }
+  .ex-item {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px 24px;
+    transition: border-color 0.2s;
+  }
+  .ex-item.correct-bg  { border-color: #4ade80; background: #052e16; }
+  .ex-item.wrong-bg    { border-color: #f87171; background: #2d0000; }
+
+  .ex-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #475569;
+    margin-bottom: 8px;
+  }
+  .ex-question {
+    color: #e2e8f0;
+    font-size: 1.02rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+    line-height: 1.4;
+  }
+  .ex-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .opt-btn {
+    font-family: 'Source Serif 4', serif;
+    font-size: 0.9rem;
+    padding: 8px 20px;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #0f172a;
+    color: #cbd5e1;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .opt-btn:hover:not(:disabled) {
+    border-color: #94a3b8;
+    background: #1e293b;
+    color: #fff;
+  }
+  .opt-btn.selected { border-color: #60a5fa; background: #1e3a8a; color: #bfdbfe; }
+  .opt-btn.correct  { border-color: #4ade80 !important; background: #052e16 !important; color: #86efac !important; }
+  .opt-btn.wrong    { border-color: #f87171 !important; background: #450a0a !important; color: #fca5a5 !important; }
+  .opt-btn:disabled { cursor: not-allowed; }
+
+  .ex-feedback {
+    margin-top: 12px;
+    font-size: 0.88rem;
+    border-radius: 6px;
+    padding: 8px 12px;
+    display: none;
+    font-style: italic;
+  }
+  .ex-feedback.visible { display: block; }
+  .ex-feedback.ok  { background: #052e16; color: #86efac; border: 1px solid #166534; }
+  .ex-feedback.bad { background: #450a0a; color: #fca5a5; border: 1px solid #991b1b; }
+
+  /* fill-in */
+  .fill-input {
+    font-family: 'Source Serif 4', serif;
+    font-size: 0.97rem;
+    background: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    color: #e2e8f0;
+    padding: 8px 16px;
+    width: 200px;
+    outline: none;
+    transition: border-color 0.15s;
+  }
+  .fill-input:focus { border-color: #60a5fa; }
+  .fill-input.correct-input { border-color: #4ade80; background: #052e16; color: #86efac; }
+  .fill-input.wrong-input   { border-color: #f87171; background: #450a0a; color: #fca5a5; }
+
+  /* check button */
+  .check-btn {
+    display: block;
+    margin: 36px auto 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 16px 52px;
+    background: #fff;
+    color: var(--neutral);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    letter-spacing: 0.02em;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 2px 0 #94a3b8;
+  }
+  .check-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #94a3b8;
+  }
+  .check-btn:active { transform: translateY(0); box-shadow: 0 2px 0 #94a3b8; }
+
+  /* score panel */
+  .score-panel {
+    display: none;
+    margin: 28px auto 0;
+    max-width: 380px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 28px;
+    text-align: center;
+  }
+  .score-panel.visible { display: block; }
+  .score-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1;
+  }
+  .score-num span { color: #60a5fa; }
+  .score-label { color: #94a3b8; margin-top: 6px; font-size: 0.9rem; }
+  .score-msg { margin-top: 14px; font-size: 1rem; color: #e2e8f0; font-weight: 600; }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 32px 20px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: #94a3b8;
+    border-top: 1px solid var(--line);
+  }
+
+  /* ── UTILITY ── */
+  .mt-4  { margin-top: 16px; }
+  .mt-6  { margin-top: 24px; }
+  .mt-8  { margin-top: 32px; }
+  .bold  { font-weight: 600; }
+  .mono  { font-family: 'DM Mono', monospace; font-size: 0.88rem; }
+  .many-c { color: var(--many); font-weight: 600; }
+  .much-c { color: var(--much); font-weight: 600; }
+
+  kbd {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.85rem;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 1px 7px;
+    color: #1e293b;
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header>
+  <p class="header-label">English Grammar · Complete Guide</p>
+  <h1>
+    <span class="many">How Many</span>
+    <span class="amp"> & </span>
+    <span class="much">How Much</span>
+  </h1>
+  <p class="header-sub">Countable · Uncountable · Questions · Quantities</p>
+  <div class="header-pills">
+    <span class="pill">Countable nouns</span>
+    <span class="pill">Uncountable nouns</span>
+    <span class="pill">Rules &amp; formulas</span>
+    <span class="pill">Short answers</span>
+    <span class="pill">Common mistakes</span>
+    <span class="pill">15 exercises</span>
+  </div>
+</header>
+
+<!-- ══════════════ MAIN ══════════════ -->
+<main>
+<div class="container">
+
+<!-- ──────────── 1. INTRODUCTION ──────────── -->
+<section class="section">
+  <p class="section-tag">01 · Introduction</p>
+  <h2>What Are <span class="many-c">How Many</span> and <span class="much-c">How Much</span>?</h2>
+
+  <p>
+    Both <strong class="many-c">How many</strong> and <strong class="much-c">How much</strong> are question expressions used in English to ask about <strong>quantity</strong> — in other words, <em>how large an amount or number of something is</em>. They look similar and share the same purpose, but they are <strong>not interchangeable</strong>.
+  </p>
+  <p>
+    The rule is simple: the expression you choose depends entirely on the <strong>type of noun</strong> that follows it. Before you can master these two structures, you need to understand the difference between <strong>countable</strong> and <strong>uncountable</strong> nouns.
+  </p>
+
+  <div class="cards">
+    <div class="card many">
+      <div class="card-head">
+        <div class="card-icon">🔢</div>
+        <h3>How Many</h3>
+      </div>
+      <p style="margin:0;font-size:0.94rem;">Used with <strong>countable nouns</strong> — things you can count individually (one, two, three…)</p>
+    </div>
+    <div class="card much">
+      <div class="card-head">
+        <div class="card-icon">⚖️</div>
+        <h3>How Much</h3>
+      </div>
+      <p style="margin:0;font-size:0.94rem;">Used with <strong>uncountable nouns</strong> — things that cannot be counted individually (a quantity or mass)</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 2. COUNTABLE NOUNS ──────────── -->
+<section class="section">
+  <p class="section-tag">02 · Foundation</p>
+  <h2>Countable Nouns</h2>
+
+  <p>
+    A <strong>countable noun</strong> (also called a <em>count noun</em>) is a noun that refers to something you can <strong>count as individual, separate units</strong>. Countable nouns have both a <strong>singular</strong> and a <strong>plural</strong> form.
+  </p>
+
+  <div class="def-box many">
+    <p>📌 <strong>Key test:</strong> If you can put a number in front of a noun — <em>one apple, two apples, three apples</em> — then it is a countable noun.</p>
+  </div>
+
+  <p>Countable nouns can be used with:</p>
+  <ul style="margin:0 0 18px 24px;color:#334155;">
+    <li style="margin-bottom:6px;">The indefinite article: <kbd>a / an</kbd> — <em>a book, an egg</em></li>
+    <li style="margin-bottom:6px;">Numbers: <kbd>one, two, three…</kbd> — <em>five dogs</em></li>
+    <li style="margin-bottom:6px;">Plural forms: <kbd>-s / -es / irregular</kbd> — <em>chairs, boxes, children</em></li>
+    <li style="margin-bottom:6px;">Quantifiers: <kbd>many, a few, several, a lot of</kbd></li>
+  </ul>
+
+  <p class="bold mt-4">Examples of countable nouns:</p>
+  <ul class="ex-list">
+    <li><span class="bullet neutral">🍎</span><span><span class="ex-en">apple / apples</span><span class="ex-note">one apple · two apples · many apples</span></span></li>
+    <li><span class="bullet neutral">📚</span><span><span class="ex-en">book / books</span><span class="ex-note">a book · three books · several books</span></span></li>
+    <li><span class="bullet neutral">🐕</span><span><span class="ex-en">dog / dogs</span><span class="ex-note">one dog · five dogs · a few dogs</span></span></li>
+    <li><span class="bullet neutral">🚗</span><span><span class="ex-en">car / cars</span><span class="ex-note">a car · two cars · many cars</span></span></li>
+    <li><span class="bullet neutral">💺</span><span><span class="ex-en">chair / chairs</span><span class="ex-note">one chair · four chairs · several chairs</span></span></li>
+    <li><span class="bullet neutral">🧒</span><span><span class="ex-en">child / children (irregular)</span><span class="ex-note">a child · three children · many children</span></span></li>
+    <li><span class="bullet neutral">🏠</span><span><span class="ex-en">house / houses</span><span class="ex-note">one house · ten houses · a few houses</span></span></li>
+    <li><span class="bullet neutral">💡</span><span><span class="ex-en">idea / ideas</span><span class="ex-note">an idea · many ideas · a lot of ideas</span></span></li>
+  </ul>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 3. UNCOUNTABLE NOUNS ──────────── -->
+<section class="section">
+  <p class="section-tag">03 · Foundation</p>
+  <h2>Uncountable Nouns</h2>
+
+  <p>
+    An <strong>uncountable noun</strong> (also called a <em>mass noun</em> or <em>non-count noun</em>) refers to something that <strong>cannot be counted as individual units</strong>. These nouns are typically perceived as a mass, liquid, substance, concept, or abstract idea.
+  </p>
+
+  <div class="def-box much">
+    <p>📌 <strong>Key test:</strong> If you <em>cannot</em> say <em>"one water, two waters"</em> naturally, it is an uncountable noun. You cannot put a number directly before it.</p>
+  </div>
+
+  <p>Uncountable nouns:</p>
+  <ul style="margin:0 0 18px 24px;color:#334155;">
+    <li style="margin-bottom:6px;"><strong>Do NOT</strong> use <kbd>a / an</kbd> — ✗ <em>a water</em></li>
+    <li style="margin-bottom:6px;"><strong>Do NOT</strong> have a plural form — ✗ <em>waters</em> (in normal usage)</li>
+    <li style="margin-bottom:6px;"><strong>Use</strong> quantifiers like: <kbd>much, a little, a lot of, some, any</kbd></li>
+    <li style="margin-bottom:6px;"><strong>Use</strong> unit expressions: <kbd>a glass of water, a piece of bread, a cup of tea</kbd></li>
+  </ul>
+
+  <p class="bold mt-4">Main categories of uncountable nouns:</p>
+
+  <table class="compare-table" style="margin-top:14px;">
+    <thead>
+      <tr>
+        <th class="neutral">Category</th>
+        <th class="neutral">Examples</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Liquids</strong></td><td>water, milk, juice, coffee, tea, oil, soup</td></tr>
+      <tr><td><strong>Food substances</strong></td><td>bread, rice, pasta, butter, flour, salt, sugar, cheese</td></tr>
+      <tr><td><strong>Materials</strong></td><td>wood, metal, plastic, glass, cotton, paper, gold</td></tr>
+      <tr><td><strong>Abstract ideas</strong></td><td>love, freedom, happiness, information, knowledge, time</td></tr>
+      <tr><td><strong>Weather/Nature</strong></td><td>rain, snow, wind, sunshine, thunder, fog</td></tr>
+      <tr><td><strong>Academic subjects</strong></td><td>music, art, homework, advice, research, work</td></tr>
+      <tr><td><strong>Other</strong></td><td>money, traffic, luggage, furniture, equipment, news</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 4. HOW MANY ──────────── -->
+<section class="section">
+  <p class="section-tag">04 · Main Structure</p>
+  <h2 class="many-c">How Many</h2>
+
+  <p>
+    <strong class="many-c">How many</strong> is used to ask about the <strong>number or quantity of countable nouns</strong>. It always precedes a <strong>plural noun</strong>.
+  </p>
+
+  <div class="def-box many">
+    <p><strong>Definition:</strong> Use <strong>How many</strong> when you want to find out a specific number of something that can be counted individually.</p>
+  </div>
+
+  <div class="formula many">
+    <strong>FORMULA:</strong><br/>
+    HOW MANY + [plural countable noun] + [auxiliary verb] + [subject] + [rest of sentence]?
+  </div>
+
+  <p class="bold mt-6">Full sentence examples:</p>
+  <ul class="ex-list">
+    <li><span class="bullet many">→</span><span><span class="ex-en">How many <span class="many-c">students</span> are in your class?</span><span class="ex-note">students = countable (you can count each student)</span></span></li>
+    <li><span class="bullet many">→</span><span><span class="ex-en">How many <span class="many-c">apples</span> do you want?</span><span class="ex-note">apples = countable (one apple, two apples…)</span></span></li>
+    <li><span class="bullet many">→</span><span><span class="ex-en">How many <span class="many-c">brothers</span> do you have?</span><span class="ex-note">brothers = countable (you count family members)</span></span></li>
+    <li><span class="bullet many">→</span><span><span class="ex-en">How many <span class="many-c">languages</span> does she speak?</span><span class="ex-note">languages = countable (English, Spanish, French…)</span></span></li>
+    <li><span class="bullet many">→</span><span><span class="ex-en">How many <span class="many-c">pages</span> are there in the book?</span><span class="ex-note">pages = countable (page 1, page 2…)</span></span></li>
+    <li><span class="bullet many">→</span><span><span class="ex-en">How many <span class="many-c">chairs</span> do we need?</span><span class="ex-note">chairs = countable (one chair, two chairs…)</span></span></li>
+    <li><span class="bullet many">→</span><span><span class="ex-en">How many <span class="many-c">eggs</span> are left in the fridge?</span><span class="ex-note">eggs = countable (one egg, two eggs…)</span></span></li>
+    <li><span class="bullet many">→</span><span><span class="ex-en">How many <span class="many-c">times</span> have you visited Paris?</span><span class="ex-note">times = countable (once, twice, three times…)</span></span></li>
+  </ul>
+
+  <p class="bold mt-6">Short answers for <span class="many-c">How many</span>:</p>
+  <div class="hi-box neutral mt-4">
+    <p><strong>How many students are in your class?</strong></p>
+    <ul style="margin:10px 0 0 20px;color:#334155;font-size:0.93rem;">
+      <li>→ <em>Twenty. / Twenty students. / There are twenty students.</em></li>
+      <li>→ <em>A lot. / Not many. / A few. / None.</em></li>
+    </ul>
+  </div>
+
+  <p class="bold mt-6">In affirmative and negative sentences (with <em>many</em>):</p>
+  <ul class="ex-list">
+    <li><span class="bullet many">+</span><span><span class="ex-en">There are <span class="many-c">many</span> books on the shelf.</span><span class="ex-note">affirmative — many students attended</span></span></li>
+    <li><span class="bullet many">−</span><span><span class="ex-en">There aren't <span class="many-c">many</span> tickets left.</span><span class="ex-note">negative — we don't have a large number</span></span></li>
+    <li><span class="bullet many">?</span><span><span class="ex-en">Are there <span class="many-c">many</span> people at the party?</span><span class="ex-note">question without "how" — general quantity inquiry</span></span></li>
+  </ul>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 5. HOW MUCH ──────────── -->
+<section class="section">
+  <p class="section-tag">05 · Main Structure</p>
+  <h2 class="much-c">How Much</h2>
+
+  <p>
+    <strong class="much-c">How much</strong> is used in two important and different ways: to ask about the <strong>quantity of uncountable nouns</strong>, and to ask about <strong>price or cost</strong>.
+  </p>
+
+  <div class="def-box much">
+    <p><strong>Definition:</strong> Use <strong>How much</strong> when you want to find out the quantity of something that cannot be counted individually, OR when you want to know the price of something.</p>
+  </div>
+
+  <div class="formula much">
+    <strong>FORMULA 1 (quantity):</strong><br/>
+    HOW MUCH + [uncountable noun] + [auxiliary verb] + [subject] + [rest of sentence]?<br/><br/>
+    <strong>FORMULA 2 (price):</strong><br/>
+    HOW MUCH + [does/do/is/are] + [subject/item] + [cost / be]?
+  </div>
+
+  <p class="bold mt-6">Quantity examples:</p>
+  <ul class="ex-list">
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">water</span> do you drink per day?</span><span class="ex-note">water = uncountable (you can't say "one water, two waters")</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">sugar</span> do you want in your coffee?</span><span class="ex-note">sugar = uncountable (it's a substance)</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">time</span> do we have?</span><span class="ex-note">time = uncountable (used as a mass concept here)</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">milk</span> is in the fridge?</span><span class="ex-note">milk = uncountable (a liquid)</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">homework</span> did the teacher give?</span><span class="ex-note">homework = uncountable (always treated as a mass)</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">rice</span> do you eat every day?</span><span class="ex-note">rice = uncountable (tiny grains, treated as a substance)</span></span></li>
+  </ul>
+
+  <p class="bold mt-6">Price / cost examples:</p>
+  <ul class="ex-list">
+    <li><span class="bullet much">$</span><span><span class="ex-en">How much <span class="much-c">does</span> this jacket <span class="much-c">cost</span>?</span><span class="ex-note">asking the price of a single item</span></span></li>
+    <li><span class="bullet much">$</span><span><span class="ex-en">How much <span class="much-c">is</span> the ticket?</span><span class="ex-note">short form — "how much is" = what is the price</span></span></li>
+    <li><span class="bullet much">$</span><span><span class="ex-en">How much <span class="much-c">do</span> these shoes <span class="much-c">cost</span>?</span><span class="ex-note">plural item — but still "how much" for price</span></span></li>
+    <li><span class="bullet much">$</span><span><span class="ex-en">How much <span class="much-c">was</span> the meal?</span><span class="ex-note">past tense price question</span></span></li>
+    <li><span class="bullet much">$</span><span><span class="ex-en">How much <span class="much-c">does</span> rent <span class="much-c">cost</span> in this city?</span><span class="ex-note">rent = uncountable concept, price context</span></span></li>
+  </ul>
+
+  <div class="hi-box gold mt-6">
+    <p class="hi-box-label">⚠️ Important rule — PRICE</p>
+    <p>When asking about <strong>price</strong>, we <strong>always</strong> use <strong class="much-c">How much</strong> — even if the thing we're asking about is countable. For example: <em>"How much are these bananas?"</em> (bananas are countable, but we are asking about price, not number).</p>
+  </div>
+
+  <p class="bold mt-6">Short answers for <span class="much-c">How much</span>:</p>
+  <div class="hi-box neutral mt-4">
+    <p><strong>How much water do you drink per day?</strong></p>
+    <ul style="margin:10px 0 0 20px;color:#334155;font-size:0.93rem;">
+      <li>→ <em>A lot. / Not much. / A little. / About two litres.</em></li>
+    </ul>
+    <p style="margin-top:12px;"><strong>How much does this cost?</strong></p>
+    <ul style="margin:10px 0 0 20px;color:#334155;font-size:0.93rem;">
+      <li>→ <em>Ten dollars. / It's $10. / Not much. / It's free.</em></li>
+    </ul>
+  </div>
+
+  <p class="bold mt-6">In affirmative and negative sentences (with <em>much</em>):</p>
+  <ul class="ex-list">
+    <li><span class="bullet much">+</span><span><span class="ex-en">There is <span class="much-c">a lot of</span> traffic today.</span><span class="ex-note">affirmative — "much" is rarely used in affirmatives; "a lot of" is preferred</span></span></li>
+    <li><span class="bullet much">−</span><span><span class="ex-en">There isn't <span class="much-c">much</span> sugar left.</span><span class="ex-note">negative — "much" is natural in negatives</span></span></li>
+    <li><span class="bullet much">?</span><span><span class="ex-en">Is there <span class="much-c">much</span> noise outside?</span><span class="ex-note">question without "how" — general quantity inquiry</span></span></li>
+  </ul>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 6. KEY DIFFERENCES ──────────── -->
+<section class="section">
+  <p class="section-tag">06 · Comparison</p>
+  <h2>Key Differences at a Glance</h2>
+
+  <table class="compare-table mt-4">
+    <thead>
+      <tr>
+        <th class="neutral" style="width:22%">Feature</th>
+        <th class="many" style="width:39%">How Many</th>
+        <th class="much" style="width:39%">How Much</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Noun type</strong></td>
+        <td class="many">Countable nouns</td>
+        <td class="much">Uncountable nouns (+ price)</td>
+      </tr>
+      <tr>
+        <td><strong>Noun form</strong></td>
+        <td class="many">Always PLURAL</td>
+        <td class="much">Always SINGULAR (no plural)</td>
+      </tr>
+      <tr>
+        <td><strong>Can count?</strong></td>
+        <td class="many">Yes — one, two, three…</td>
+        <td class="much">No — measured in units/amount</td>
+      </tr>
+      <tr>
+        <td><strong>Examples</strong></td>
+        <td class="many">books, students, cars, eggs</td>
+        <td class="much">water, money, rice, advice</td>
+      </tr>
+      <tr>
+        <td><strong>Typical answers</strong></td>
+        <td class="many">Five / Twenty / A few / None</td>
+        <td class="much">A lot / A little / Not much / 2 kg</td>
+      </tr>
+      <tr>
+        <td><strong>Used for price?</strong></td>
+        <td>No</td>
+        <td class="much">Yes — "How much is it?"</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="bold mt-8">Side-by-side comparisons:</p>
+  <div class="ex-2col mt-4">
+    <div class="ex-2col-box many">
+      <div class="ex-2col-label">🔢 How many</div>
+      <p>How many <strong>cups</strong> do you have?</p>
+      <p>How many <strong>friends</strong> did she invite?</p>
+      <p>How many <strong>countries</strong> have you visited?</p>
+      <p>How many <strong>exercises</strong> are there?</p>
+    </div>
+    <div class="ex-2col-box much">
+      <div class="ex-2col-label">⚖️ How much</div>
+      <p>How much <strong>coffee</strong> do you drink?</p>
+      <p>How much <strong>time</strong> do we need?</p>
+      <p>How much <strong>experience</strong> does she have?</p>
+      <p>How much <strong>work</strong> is left?</p>
+    </div>
+  </div>
+
+  <div class="ex-2col">
+    <div class="ex-2col-box many">
+      <div class="ex-2col-label">🔢 How many — food</div>
+      <p>How many <strong>eggs</strong> did you buy?</p>
+      <p>How many <strong>slices of bread</strong> do you want?</p>
+      <p>How many <strong>cookies</strong> did she eat?</p>
+    </div>
+    <div class="ex-2col-box much">
+      <div class="ex-2col-label">⚖️ How much — food</div>
+      <p>How much <strong>flour</strong> do we need?</p>
+      <p>How much <strong>butter</strong> is in the recipe?</p>
+      <p>How much <strong>soup</strong> did he eat?</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 7. SPECIAL CASES ──────────── -->
+<section class="section">
+  <p class="section-tag">07 · Special Cases</p>
+  <h2>Tricky Nouns & Special Cases</h2>
+
+  <p>Some nouns are <strong>usually uncountable but can become countable</strong> in specific contexts, changing the question structure entirely. These nouns are among the most common source of errors.</p>
+
+  <div class="hi-box gold">
+    <p class="hi-box-label">⚡ Dual-use nouns — context matters!</p>
+    <p>Some nouns change meaning depending on whether they are used as countable or uncountable. Pay attention to the context.</p>
+  </div>
+
+  <table class="compare-table mt-4">
+    <thead>
+      <tr>
+        <th class="neutral">Noun</th>
+        <th class="much">Uncountable (How much)</th>
+        <th class="many">Countable (How many)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>paper</strong></td>
+        <td><em>How much paper did you use?</em> (the material)</td>
+        <td><em>How many papers did you read?</em> (newspapers / documents)</td>
+      </tr>
+      <tr>
+        <td><strong>glass</strong></td>
+        <td><em>How much glass is in the window?</em> (the material)</td>
+        <td><em>How many glasses are on the table?</em> (drinking glasses)</td>
+      </tr>
+      <tr>
+        <td><strong>chicken</strong></td>
+        <td><em>How much chicken do you want?</em> (the meat)</td>
+        <td><em>How many chickens are on the farm?</em> (the animals)</td>
+      </tr>
+      <tr>
+        <td><strong>time</strong></td>
+        <td><em>How much time do you have?</em> (general concept)</td>
+        <td><em>How many times have you seen that film?</em> (occasions)</td>
+      </tr>
+      <tr>
+        <td><strong>coffee</strong></td>
+        <td><em>How much coffee do you drink?</em> (the liquid)</td>
+        <td><em>How many coffees did you order?</em> (cups of coffee)</td>
+      </tr>
+      <tr>
+        <td><strong>experience</strong></td>
+        <td><em>How much experience does she have?</em> (overall)</td>
+        <td><em>How many experiences did you have abroad?</em> (specific events)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="bold mt-8">Unit expressions with uncountable nouns</p>
+  <p>
+    When we want to express specific quantities of uncountable nouns, we use <strong>unit expressions</strong> — these make the noun countable so you can use <strong class="many-c">How many</strong>:
+  </p>
+  <ul class="ex-list">
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">water</span>? → How many <span class="many-c">glasses of water</span>?</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">bread</span>? → How many <span class="many-c">slices of bread</span>?</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">rice</span>? → How many <span class="many-c">cups of rice</span>?</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">sugar</span>? → How many <span class="many-c">spoons of sugar</span>?</span></span></li>
+    <li><span class="bullet much">→</span><span><span class="ex-en">How much <span class="much-c">milk</span>? → How many <span class="many-c">litres of milk</span>?</span></span></li>
+  </ul>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 8. QUANTIFIERS ──────────── -->
+<section class="section">
+  <p class="section-tag">08 · Answering & Quantifiers</p>
+  <h2>Quantifiers Used in Answers</h2>
+
+  <p>When answering questions with <em>How many</em> or <em>How much</em>, we often use <strong>quantifiers</strong> rather than exact numbers. Here is a full guide:</p>
+
+  <table class="compare-table mt-4">
+    <thead>
+      <tr>
+        <th class="neutral">Quantifier</th>
+        <th class="many">With countable (How many)</th>
+        <th class="much">With uncountable (How much)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>a lot of</strong></td>
+        <td>a lot of <em>students</em> ✔</td>
+        <td>a lot of <em>water</em> ✔</td>
+      </tr>
+      <tr>
+        <td><strong>lots of</strong></td>
+        <td>lots of <em>books</em> ✔</td>
+        <td>lots of <em>time</em> ✔</td>
+      </tr>
+      <tr>
+        <td><strong>some</strong></td>
+        <td>some <em>apples</em> ✔</td>
+        <td>some <em>milk</em> ✔</td>
+      </tr>
+      <tr>
+        <td><strong>any</strong></td>
+        <td>any <em>questions</em>? ✔</td>
+        <td>any <em>sugar</em>? ✔</td>
+      </tr>
+      <tr>
+        <td><strong>many / much</strong></td>
+        <td>many <em>cars</em> ✔</td>
+        <td>much <em>traffic</em> ✔</td>
+      </tr>
+      <tr>
+        <td><strong>a few</strong></td>
+        <td>a few <em>minutes</em> ✔ (a small number)</td>
+        <td>✗ not used</td>
+      </tr>
+      <tr>
+        <td><strong>few</strong></td>
+        <td>few <em>people came</em> ✔ (almost none)</td>
+        <td>✗ not used</td>
+      </tr>
+      <tr>
+        <td><strong>a little</strong></td>
+        <td>✗ not used</td>
+        <td>a little <em>money</em> ✔ (a small amount)</td>
+      </tr>
+      <tr>
+        <td><strong>little</strong></td>
+        <td>✗ not used</td>
+        <td>little <em>hope</em> ✔ (almost none)</td>
+      </tr>
+      <tr>
+        <td><strong>no / none</strong></td>
+        <td>no <em>students</em> ✔</td>
+        <td>no <em>water</em> ✔</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="hi-box green mt-6">
+    <p class="hi-box-label">✅ Memory tip — few vs little</p>
+    <p><strong>A few / Few</strong> → countable nouns (think of <em>individual items you can count</em>)<br/>
+    <strong>A little / Little</strong> → uncountable nouns (think of <em>a small quantity of something</em>)</p>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 9. COMMON MISTAKES ──────────── -->
+<section class="section">
+  <p class="section-tag">09 · Common Mistakes</p>
+  <h2>Common Mistakes to Avoid</h2>
+
+  <div class="hi-box red">
+    <p class="hi-box-label">❌ Mistake 1 — Using "How many" with uncountable nouns</p>
+    <p>
+      <strong>Wrong:</strong> <em>How many water do you drink?</em><br/>
+      <strong>Correct:</strong> <em>How <span class="much-c">much</span> water do you drink?</em>
+    </p>
+  </div>
+  <div class="hi-box red mt-4">
+    <p class="hi-box-label">❌ Mistake 2 — Using "How much" with countable nouns</p>
+    <p>
+      <strong>Wrong:</strong> <em>How much books are on the shelf?</em><br/>
+      <strong>Correct:</strong> <em>How <span class="many-c">many</span> books are on the shelf?</em>
+    </p>
+  </div>
+  <div class="hi-box red mt-4">
+    <p class="hi-box-label">❌ Mistake 3 — Using "How many" for price</p>
+    <p>
+      <strong>Wrong:</strong> <em>How many does this cost?</em><br/>
+      <strong>Correct:</strong> <em>How <span class="much-c">much</span> does this cost?</em>
+    </p>
+  </div>
+  <div class="hi-box red mt-4">
+    <p class="hi-box-label">❌ Mistake 4 — Singular noun after "How many"</p>
+    <p>
+      <strong>Wrong:</strong> <em>How many student is in the class?</em><br/>
+      <strong>Correct:</strong> <em>How many <span class="many-c">students</span> are in the class?</em> (plural noun + plural verb)
+    </p>
+  </div>
+  <div class="hi-box red mt-4">
+    <p class="hi-box-label">❌ Mistake 5 — Forgetting the noun after "How much"</p>
+    <p>
+      <strong>Wrong:</strong> <em>How much you need?</em><br/>
+      <strong>Correct:</strong> <em>How much <span class="much-c">money</span> do you need?</em> OR <em>How much do you need?</em> (if context is clear, noun can be omitted but verb must remain)
+    </p>
+  </div>
+  <div class="hi-box red mt-4">
+    <p class="hi-box-label">❌ Mistake 6 — Using "a few" with uncountable nouns</p>
+    <p>
+      <strong>Wrong:</strong> <em>There is a few milk in the glass.</em><br/>
+      <strong>Correct:</strong> <em>There is a <span class="much-c">little</span> milk in the glass.</em>
+    </p>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ──────────── 10. REAL CONVERSATIONS ──────────── -->
+<section class="section" style="padding-bottom:60px;">
+  <p class="section-tag">10 · Real Use</p>
+  <h2>Real Conversations & Context</h2>
+
+  <p>See how <em>How many</em> and <em>How much</em> appear in natural everyday conversations:</p>
+
+  <div class="hi-box neutral mt-4">
+    <p class="hi-box-label">🛒 At the supermarket</p>
+    <p>
+      <strong>A:</strong> Excuse me, how much <em>does</em> this cheese <em>cost</em>?<br/>
+      <strong>B:</strong> It's $4 for 200 grams.<br/>
+      <strong>A:</strong> And how many <em>slices</em> are in the packet?<br/>
+      <strong>B:</strong> About twelve slices.<br/>
+      <strong>A:</strong> Great. How much <em>milk</em> is left at home? I need to check.<br/>
+      <strong>B:</strong> Not much. Maybe half a litre.
+    </p>
+  </div>
+
+  <div class="hi-box neutral mt-4">
+    <p class="hi-box-label">📚 In the classroom</p>
+    <p>
+      <strong>Teacher:</strong> How many <em>students</em> finished the homework?<br/>
+      <strong>Students:</strong> Most of us!<br/>
+      <strong>Teacher:</strong> How much <em>time</em> did it take you?<br/>
+      <strong>Students:</strong> About an hour.<br/>
+      <strong>Teacher:</strong> How many <em>exercises</em> were there?<br/>
+      <strong>Students:</strong> Ten. But they were easy!
+    </p>
+  </div>
+
+  <div class="hi-box neutral mt-4">
+    <p class="hi-box-label">✈️ Planning a trip</p>
+    <p>
+      <strong>A:</strong> How much <em>money</em> did you bring for the trip?<br/>
+      <strong>B:</strong> About 500 euros.<br/>
+      <strong>A:</strong> How many <em>days</em> are you staying?<br/>
+      <strong>B:</strong> Five days. How much <em>luggage</em> are you allowed to bring?<br/>
+      <strong>A:</strong> 23 kg per person. How many <em>bags</em> are you taking?<br/>
+      <strong>B:</strong> Just one carry-on and a small backpack.
+    </p>
+  </div>
+</section>
+
+</div><!-- /container -->
+</main>
+
+<!-- ══════════════ EXERCISES ══════════════ -->
+<section class="exercises-section">
+  <div class="container">
+    <div class="ex-header">
+      <p class="section-tag">Practice</p>
+      <h2>15 Exercises</h2>
+      <p>Choose the correct answer for each question, then click the button to see your results.</p>
+    </div>
+
+    <div class="ex-grid" id="exerciseGrid">
+
+      <!-- EX 1 -->
+      <div class="ex-item" id="ex1">
+        <div class="ex-num">Exercise 01</div>
+        <div class="ex-question">__________ books do you have in your bag?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="1" data-val="How many" data-correct="true">How many</button>
+          <button class="opt-btn" data-q="1" data-val="How much" data-correct="false">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb1"></div>
+      </div>
+
+      <!-- EX 2 -->
+      <div class="ex-item" id="ex2">
+        <div class="ex-num">Exercise 02</div>
+        <div class="ex-question">__________ water do you drink every day?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="2" data-val="How many" data-correct="false">How many</button>
+          <button class="opt-btn" data-q="2" data-val="How much" data-correct="true">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb2"></div>
+      </div>
+
+      <!-- EX 3 -->
+      <div class="ex-item" id="ex3">
+        <div class="ex-num">Exercise 03</div>
+        <div class="ex-question">__________ does this jacket cost?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="3" data-val="How many" data-correct="false">How many</button>
+          <button class="opt-btn" data-q="3" data-val="How much" data-correct="true">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb3"></div>
+      </div>
+
+      <!-- EX 4 -->
+      <div class="ex-item" id="ex4">
+        <div class="ex-num">Exercise 04</div>
+        <div class="ex-question">__________ students are in your English class?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="4" data-val="How many" data-correct="true">How many</button>
+          <button class="opt-btn" data-q="4" data-val="How much" data-correct="false">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb4"></div>
+      </div>
+
+      <!-- EX 5 -->
+      <div class="ex-item" id="ex5">
+        <div class="ex-num">Exercise 05</div>
+        <div class="ex-question">__________ sugar do you want in your tea?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="5" data-val="How many" data-correct="false">How many</button>
+          <button class="opt-btn" data-q="5" data-val="How much" data-correct="true">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb5"></div>
+      </div>
+
+      <!-- EX 6 -->
+      <div class="ex-item" id="ex6">
+        <div class="ex-num">Exercise 06</div>
+        <div class="ex-question">__________ languages does she speak?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="6" data-val="How many" data-correct="true">How many</button>
+          <button class="opt-btn" data-q="6" data-val="How much" data-correct="false">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb6"></div>
+      </div>
+
+      <!-- EX 7 -->
+      <div class="ex-item" id="ex7">
+        <div class="ex-num">Exercise 07</div>
+        <div class="ex-question">__________ homework did the teacher give today?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="7" data-val="How many" data-correct="false">How many</button>
+          <button class="opt-btn" data-q="7" data-val="How much" data-correct="true">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb7"></div>
+      </div>
+
+      <!-- EX 8 -->
+      <div class="ex-item" id="ex8">
+        <div class="ex-num">Exercise 08</div>
+        <div class="ex-question">__________ times have you visited the museum?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="8" data-val="How many" data-correct="true">How many</button>
+          <button class="opt-btn" data-q="8" data-val="How much" data-correct="false">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb8"></div>
+      </div>
+
+      <!-- EX 9 -->
+      <div class="ex-item" id="ex9">
+        <div class="ex-num">Exercise 09</div>
+        <div class="ex-question">__________ money does he earn per month?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="9" data-val="How many" data-correct="false">How many</button>
+          <button class="opt-btn" data-q="9" data-val="How much" data-correct="true">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb9"></div>
+      </div>
+
+      <!-- EX 10 -->
+      <div class="ex-item" id="ex10">
+        <div class="ex-num">Exercise 10</div>
+        <div class="ex-question">__________ eggs are left in the fridge?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="10" data-val="How many" data-correct="true">How many</button>
+          <button class="opt-btn" data-q="10" data-val="How much" data-correct="false">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb10"></div>
+      </div>
+
+      <!-- EX 11 -->
+      <div class="ex-item" id="ex11">
+        <div class="ex-num">Exercise 11</div>
+        <div class="ex-question">__________ rice do we need for the recipe?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="11" data-val="How many" data-correct="false">How many</button>
+          <button class="opt-btn" data-q="11" data-val="How much" data-correct="true">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb11"></div>
+      </div>
+
+      <!-- EX 12 -->
+      <div class="ex-item" id="ex12">
+        <div class="ex-num">Exercise 12</div>
+        <div class="ex-question">__________ countries did they visit during their trip?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="12" data-val="How many" data-correct="true">How many</button>
+          <button class="opt-btn" data-q="12" data-val="How much" data-correct="false">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb12"></div>
+      </div>
+
+      <!-- EX 13 -->
+      <div class="ex-item" id="ex13">
+        <div class="ex-num">Exercise 13</div>
+        <div class="ex-question">__________ experience do you have with computers?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="13" data-val="How many" data-correct="false">How many</button>
+          <button class="opt-btn" data-q="13" data-val="How much" data-correct="true">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb13"></div>
+      </div>
+
+      <!-- EX 14 -->
+      <div class="ex-item" id="ex14">
+        <div class="ex-num">Exercise 14</div>
+        <div class="ex-question">__________ slices of pizza did you eat?</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="14" data-val="How many" data-correct="true">How many</button>
+          <button class="opt-btn" data-q="14" data-val="How much" data-correct="false">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb14"></div>
+      </div>
+
+      <!-- EX 15 -->
+      <div class="ex-item" id="ex15">
+        <div class="ex-num">Exercise 15</div>
+        <div class="ex-question">__________ milk is in the bottle? It looks almost empty.</div>
+        <div class="ex-options">
+          <button class="opt-btn" data-q="15" data-val="How many" data-correct="false">How many</button>
+          <button class="opt-btn" data-q="15" data-val="How much" data-correct="true">How much</button>
+        </div>
+        <div class="ex-feedback" id="fb15"></div>
+      </div>
+
+    </div><!-- /ex-grid -->
+
+    <button class="check-btn" id="checkBtn" onclick="checkAnswers()">Check My Answers</button>
+
+    <div class="score-panel" id="scorePanel">
+      <div class="score-num" id="scoreNum">0<span>/15</span></div>
+      <div class="score-label" id="scoreLabel"></div>
+      <div class="score-msg" id="scoreMsg"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="container">
+    HOW MUCH &amp; HOW MANY · COMPLETE GRAMMAR GUIDE · ENGLISH LANGUAGE REFERENCE
+  </div>
+</footer>
+
+<script>
+var userAnswers = {};
+var explanations = {
+  1:  { correct: "How many",  why: "'books' is a countable noun — you can count individual books." },
+  2:  { correct: "How much",  why: "'water' is uncountable — it's a liquid measured in quantity." },
+  3:  { correct: "How much",  why: "We always use 'How much' to ask about price or cost." },
+  4:  { correct: "How many",  why: "'students' is countable — you can count each student." },
+  5:  { correct: "How much",  why: "'sugar' is an uncountable substance — you measure it, not count it." },
+  6:  { correct: "How many",  why: "'languages' is countable — English, Spanish, French = individual units." },
+  7:  { correct: "How much",  why: "'homework' is uncountable — it is always treated as a mass noun." },
+  8:  { correct: "How many",  why: "'times' is countable — once, twice, three times are individual occasions." },
+  9:  { correct: "How much",  why: "'money' is uncountable — we measure amounts of money, not count them." },
+  10: { correct: "How many",  why: "'eggs' is countable — one egg, two eggs, three eggs." },
+  11: { correct: "How much",  why: "'rice' is uncountable — tiny grains treated as a substance or mass." },
+  12: { correct: "How many",  why: "'countries' is countable — Bolivia, Brazil, Chile are individual countries." },
+  13: { correct: "How much",  why: "'experience' is uncountable when referring to general knowledge or skill." },
+  14: { correct: "How many",  why: "'slices' is countable — a slice is an individual, discrete unit." },
+  15: { correct: "How much",  why: "'milk' is uncountable — it's a liquid measured in amount, not in number." }
+};
+
+// Select answer
+document.querySelectorAll('.opt-btn').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var q = this.getAttribute('data-q');
+    var val = this.getAttribute('data-val');
+    // Deselect others in same question
+    document.querySelectorAll('.opt-btn[data-q="' + q + '"]').forEach(function(b) {
+      b.classList.remove('selected');
+    });
+    this.classList.add('selected');
+    userAnswers[q] = val;
+  });
+});
+
+function checkAnswers() {
+  var score = 0;
+  var total = 15;
+
+  for (var i = 1; i <= total; i++) {
+    var q = i.toString();
+    var info = explanations[i];
+    var userAns = userAnswers[q];
+    var item = document.getElementById('ex' + i);
+    var fb = document.getElementById('fb' + i);
+
+    // Disable buttons
+    document.querySelectorAll('.opt-btn[data-q="' + q + '"]').forEach(function(b) {
+      b.disabled = true;
+      var isCorrect = b.getAttribute('data-correct') === 'true';
+      var isSelected = b.classList.contains('selected');
+      if (isCorrect) {
+        b.classList.add('correct');
+      } else if (isSelected) {
+        b.classList.add('wrong');
+      }
+    });
+
+    // Evaluate
+    var correct = (userAns === info.correct);
+    if (correct) score++;
+
+    // Feedback
+    fb.classList.add('visible');
+    if (!userAns) {
+      fb.classList.add('bad');
+      fb.textContent = '⚪ Not answered. Correct answer: ' + info.correct + '. ' + info.why;
+      item.classList.add('wrong-bg');
+    } else if (correct) {
+      fb.classList.add('ok');
+      fb.textContent = '✓ Correct! ' + info.why;
+      item.classList.add('correct-bg');
+    } else {
+      fb.classList.add('bad');
+      fb.textContent = '✗ Incorrect. The correct answer is "' + info.correct + '". ' + info.why;
+      item.classList.add('wrong-bg');
+    }
+  }
+
+  // Score panel
+  var panel = document.getElementById('scorePanel');
+  panel.classList.add('visible');
+  document.getElementById('scoreNum').innerHTML = score + '<span>/' + total + '</span>';
+
+  var pct = Math.round((score / total) * 100);
+  document.getElementById('scoreLabel').textContent = pct + '% correct';
+
+  var msgs = [
+    [15, '🏆 Perfect score! Outstanding work!'],
+    [13, '⭐ Excellent! You have mastered this topic!'],
+    [11, '👏 Great job! Just a few things to review.'],
+    [9,  '📖 Good effort! Review the sections above.'],
+    [0,  '💪 Keep practising — go back and read the rules!']
+  ];
+  var msg = msgs[msgs.length - 1][1];
+  for (var m = 0; m < msgs.length; m++) {
+    if (score >= msgs[m][0]) { msg = msgs[m][1]; break; }
+  }
+  document.getElementById('scoreMsg').textContent = msg;
+
+  // Scroll to score
+  panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+  // Disable check button
+  document.getElementById('checkBtn').disabled = true;
+  document.getElementById('checkBtn').style.opacity = '0.4';
+  document.getElementById('checkBtn').style.cursor = 'not-allowed';
+}
+</script>
+</body>
+</html>
